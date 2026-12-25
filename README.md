@@ -5,3 +5,8 @@ Hello! I am learning GitHub.
 This is my first repository.
 
 My goal is to become a developer.
+## My Developer Journey
+
+I am learning Git and GitHub.
+
+My goal is to become a professional developer.
