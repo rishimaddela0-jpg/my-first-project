@@ -1,2 +1,7 @@
-# my-first-project
-My first project as a developer.im learning git tube
+# My First Project
+
+Hello! I am learning GitHub.
+
+This is my first repository.
+
+My goal is to become a developer.
