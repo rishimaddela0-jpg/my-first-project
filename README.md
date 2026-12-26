@@ -10,3 +10,6 @@ My goal is to become a developer.
 I am learning Git and GitHub.
 
 My goal is to become a professional developer.
+## my first boku
+ what is this man
+  omg have a fun
