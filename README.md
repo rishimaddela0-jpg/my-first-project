@@ -13,3 +13,5 @@ My goal is to become a professional developer.
 ## my first boku
  what is this man
   omg have a fun
+
+ Today I understood Git.
