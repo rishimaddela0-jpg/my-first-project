@@ -15,3 +15,12 @@ My goal is to become a professional developer.
   omg have a fun
 
  Today I understood Git.
+ ## Day 2
+
+Today I learned how Git works.
+
+I understand:
+- Working Directory
+- Staging Area
+- Local Repository
+- Remote Repository
